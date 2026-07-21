@@ -8,14 +8,14 @@ Currently focused on Backend Development, AI-powered applications, and Full Stac
 
 ---
 
-## 🚀 About Me
+##  About Me
 
-- 🎓 Third-year BCA Student
-- 🎓 Software Development Graduate from NavGurukul
-- 💻 Building Full Stack MERN Applications
-- 🤖 Exploring AI, LLM Integration & AI Agents
-- 🌱 Currently learning Backend Architecture and System Design
-- 🎯 Looking for Software Engineer opportunities
+-  Third-year BCA Student
+-  Software Development Graduate from NavGurukul
+-  Building Full Stack MERN Applications
+-  Exploring AI, LLM Integration & AI Agents
+-  Currently learning Backend Architecture and System Design
+-  Looking for Software Engineer opportunities
 
 ---
 
@@ -47,21 +47,17 @@ Git • GitHub • Postman • VS Code • Render • Vercel
 
 ---
 
-# 🚀 Featured Projects
+#  Featured Projects
 
 ## SprintPilot
 
 AI-powered Jira Management System
 
-✅ JWT Authentication
-
-✅ Role-based Authorization
-
-✅ AI Copilot using Groq Llama 3.3
-
-✅ Streaming AI Responses
-
-✅ MERN Stack
+- JWT Authentication
+- Role-based Authorization
+- AI Copilot using Groq Llama 3.3
+- Streaming AI Responses
+- MERN Stack
 
 ---
 
@@ -77,7 +73,7 @@ Full Stack Movie Catalog with Authentication and Favorites.
 
 ---
 
-## 🌱 Currently Learning
+##  Currently Learning
 
 - AI Agents
 - LLM Integration
