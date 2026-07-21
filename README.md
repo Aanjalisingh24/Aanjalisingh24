@@ -19,7 +19,7 @@ Currently focused on Backend Development, AI-powered applications, and Full Stac
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 ### Languages
 
