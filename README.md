@@ -1,21 +1,19 @@
-# Hi there 👋, I'm Aanjali
+# Hi, I'm Aanjali Singh 👋
 
-### Software Developer | MERN Stack | AI-Powered Applications
+### Software Developer • MERN Stack • Backend • AI Applications
 
-I'm a Software Developer passionate about building scalable web applications and integrating LLMs into real-world products.
+I'm a Software Developer passionate about building scalable web applications and integrating Large Language Models into real-world products.
 
-Currently focused on Backend Development, AI-powered applications, and Full Stack Engineering.
+I enjoy designing backend systems, developing REST APIs, and building AI-powered features that solve practical problems. My current focus is on Backend Development, Full Stack Engineering, and LLM integrations.
 
 ---
 
-##  About Me
+##  What I'm Working On
 
--  Third-year BCA Student
--  Software Development Graduate from NavGurukul
--  Building Full Stack MERN Applications
--  Exploring AI, LLM Integration & AI Agents
--  Currently learning Backend Architecture and System Design
--  Looking for Software Engineer opportunities
+* Building Full Stack MERN applications
+* Developing AI-powered web applications with LLMs
+* Exploring AI Agents and workflow automation
+* Learning scalable backend architecture and system design
 
 ---
 
@@ -37,7 +35,7 @@ Node.js • Express.js • REST APIs • JWT Authentication
 
 MongoDB • Mongoose
 
-### AI
+### AI & LLMs
 
 Groq API • Llama 3.3 • Streaming Responses • Prompt Engineering
 
@@ -47,37 +45,54 @@ Git • GitHub • Postman • VS Code • Render • Vercel
 
 ---
 
-#  Featured Projects
+# 🌟 Featured Projects
 
-## SprintPilot
+## SprintPilot — AI-powered Jira Management System
 
-AI-powered Jira Management System
+A MERN application that combines project management with an AI Copilot.
 
-- JWT Authentication
-- Role-based Authorization
-- AI Copilot using Groq Llama 3.3
-- Streaming AI Responses
-- MERN Stack
+**Highlights**
+
+* Secure JWT Authentication
+* Role-based Authorization
+* AI Copilot powered by Groq Llama 3.3
+* Streaming AI responses
+* Project and issue management dashboard
+
+**Tech Stack:** React • Node.js • Express • MongoDB • Groq API
 
 ---
 
 ## Project Management System
 
-MERN application for managing projects, tasks and teams.
+A MERN application for managing projects, tasks, and teams with authentication and role-based access.
+
+**Tech Stack:** React • Node.js • Express • MongoDB
 
 ---
 
 ## Movie Catalog
 
-Full Stack Movie Catalog with Authentication and Favorites.
+A full-stack movie application where users can browse movies, authenticate, and manage their favorite collection.
+
+**Tech Stack:** React • Node.js • Express • MongoDB
 
 ---
 
-##  Currently Learning
+##  Currently Exploring
 
-- AI Agents
-- LLM Integration
-- System Design
-- Backend Development
-- Next.js
+* AI Agents
+* LLM Integrations
+* Backend Architecture
+* System Design
+* Next.js
+
+---
+
+## 🤝 Let's Connect
+
+* LinkedIn: https://www.linkedin.com/in/aanjalikumari05/
+* Email: buildwithaanjali@gmail.com
+
+Thanks for stopping by! Feel free to explore my repositories and connect with me.
 
