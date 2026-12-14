@@ -13,7 +13,6 @@ Currently, I'm strengthening my programming fundamentals and exploring Generativ
 ##  What I'm Working On
 
 - Building full-stack applications using the MERN stack.
-- Integrating LLMs into applications using Groq API.
 - Strengthening Python, Java, and Data Structures & Algorithms.
 - Exploring Generative AI and AI Agent workflows.
 
