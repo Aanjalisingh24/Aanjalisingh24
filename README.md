@@ -10,7 +10,7 @@ Currently, I'm strengthening my programming fundamentals and exploring Generativ
 
 ---
 
-## 🚀 What I'm Working On
+##  What I'm Working On
 
 - Building full-stack applications using the MERN stack.
 - Integrating LLMs into applications using Groq API.
@@ -19,7 +19,7 @@ Currently, I'm strengthening my programming fundamentals and exploring Generativ
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 **Languages**
 
@@ -47,7 +47,7 @@ Git • GitHub • Postman • VS Code • Render • Vercel
 
 ---
 
-## 🌟 Featured Projects
+##  Featured Projects
 
 ### 1. KnowledgeHub – Collaborative Knowledge-Sharing Platform
 
@@ -87,7 +87,7 @@ A full-stack application where users can explore, search, and filter movies and 
 
 ---
 
-## 📚 Currently Learning
+##  Currently Learning
 
 - Python programming and problem-solving.
 - Data Structures and Algorithms using Java.
@@ -97,7 +97,7 @@ A full-stack application where users can explore, search, and filter movies and 
 
 ---
 
-## 🤝 Let's Connect
+##  Let's Connect
 
 - **LinkedIn:** https://www.linkedin.com/in/aanjalikumari05/
 - **Email:** buildwithaanjali@gmail.com
